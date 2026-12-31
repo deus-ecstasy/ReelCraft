@@ -56,4 +56,5 @@ if ($LASTEXITCODE) { throw 'windeployqt failed' }
 foreach ($d in 'libgcc_s_seh-1.dll', 'libstdc++-6.dll', 'libwinpthread-1.dll') { Copy-Item "$tools\mingw1310_64\bin\$d" $app -Force }
 foreach ($d in 'avcodec', 'avformat', 'avfilter', 'avutil', 'swresample', 'swscale') { Copy-Item "$FFmpeg\bin\$d-*.dll" $app -Force }
 Copy-Item "$FFmpeg\LICENSE.txt" "$app\FFmpeg-LICENSE.txt" -Force
+Copy-Item "$PSScriptRoot\LICENSE", "$PSScriptRoot\THIRD-PARTY-NOTICES.md", "$PSScriptRoot\licenses" $app -Recurse -Force
 "Built: $app\ReelCraft.exe"

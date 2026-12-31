@@ -2,9 +2,10 @@
 
 Video editing software for Windows, written in C++20.
 
-**To use it:** run `app\ReelCraft.exe`. The `app` folder is self-contained, so you can move it or
-copy it to another 64-bit Windows 10/11 PC. Nothing needs installing. This repository holds only the
-source code: `app` is made by [building](#building).
+**To use it:** download the Windows zip from the
+[latest release](https://github.com/deus-ecstasy/ReelCraft/releases/latest), unzip it anywhere and run
+`ReelCraft.exe`. It needs 64-bit Windows 10 or 11, and nothing has to be installed. To make the app
+from the source code instead, see [Building](#building).
 
 ## Making a video
 
@@ -71,4 +72,5 @@ change and share it; if you distribute the app or a changed version, you must of
 under the same licence.
 
 It uses [FFmpeg](https://ffmpeg.org) (a GPL build, which includes x264 and x265) and
-[Qt 6](https://www.qt.io) (under the LGPL).
+[Qt 6](https://www.qt.io) (under the LGPL). [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) lists
+everything in the ready-to-run download and where its source code is.
