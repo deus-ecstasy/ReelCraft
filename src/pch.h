@@ -1,0 +1,13 @@
+#pragma once
+#include <QtCore>
+#include <QtGui>
+#include <QtWidgets>
+#include <algorithm>
+#include <atomic>
+#include <cmath>
+#include <condition_variable>
+#include <functional>
+#include <memory>
+#include <mutex>
+#include <thread>
+#include <vector>
